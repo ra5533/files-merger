@@ -1,5 +1,5 @@
 
-# 📁 Universal Files Merger (Python GUI)
+# 📁 Files Merger (Python GUI)
 
 A Python Tkinter desktop application to merge multiple files into one.
 
